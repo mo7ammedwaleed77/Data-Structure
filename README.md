@@ -13,6 +13,7 @@ Data-Structure/
 ├── 05-Queues/
 ├── 06-Trees/
 └── 07-Heaps/
+└── 08-Graphs/
 ```
 
 ## Repository Contents
@@ -50,13 +51,22 @@ Data-Structure/
 
 ### 6. Trees (`06-Trees/`)
 
+* **`ArrayBinaryTree.cpp`**: Sequential array-based Binary Tree representation (`2n+1`, `2n+2`) with parent, child, and sibling lookup.
 * **`BinaryTree.cpp`**: Binary Search Tree (BST) with insertion, search, node deletion (0, 1, or 2 children), and traversals (Pre-order, In-order, Post-order, Level-order BFS).
+* **`LectureBST.cpp`**: Full BST implementation covering all 12 standard tree operations (total/leaf/non-leaf node counts, min/max, height, and node family relations).
 * **`AVLTree.cpp`**: Self-balancing AVL Tree supporting automatic LL, RR, LR, and RL rotations.
 
 ### 7. Heaps (`07-Heaps/`)
 
 * **`MaxHeap.cpp`**: Array-based Max-Heap maintaining the largest element at the root (`insert`, `deleteMax`, `getMax`).
 * **`MinHeap.cpp`**: Array-based Min-Heap maintaining the smallest element at the root (`insert`, `deleteMin`, `getMin`).
+* **`HeapifyAndHeapSort.cpp`**: In-place `maxHeapify`, bottom-up `buildMaxHeap` ($O(n)$), `extractMax`, and `heapSort` algorithms.
+
+### 8. Graphs (`08-Graphs/`)
+
+* **`GraphAdjMatrix.cpp`**: Directed and undirected Graph representation using an Adjacency Matrix with BFS and DFS traversals.
+* **`GraphAdjList.cpp`**: Dynamic Adjacency List Graph implementation supporting Breadth-First Search (`BFS`) and Depth-First Search (`DFS`).
+* **`DijkstraShortestPath.cpp`**: Weighted Graph implementation finding single-source shortest paths using Dijkstra's algorithm.
 
 ## How to Compile & Run
 
